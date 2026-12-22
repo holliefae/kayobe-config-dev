@@ -257,7 +257,7 @@ kolla_ansible_source_version: resolute
 #kolla_enable_tls_external:
 
 # Whether TLS is enabled for the internal API endpoints. Default is 'no'.
-#kolla_enable_tls_internal:
+kolla_enable_tls_internal: true
 
 # Whether debug logging is enabled. Default is 'false'.
 #kolla_openstack_logging_debug:
